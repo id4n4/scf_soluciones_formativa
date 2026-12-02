@@ -62,7 +62,7 @@ const printPlants = (list) => {
 };
 
 const formatPrice = (price) => {
-  return `${price.toFixed(2)} €`;
+  return `${String(price.toFixed(2)).replace(".", ",")} €`;
 };
 
 printPlants(plants);

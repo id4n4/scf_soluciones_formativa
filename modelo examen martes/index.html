@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clínica Veterinaria Huellas</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+  <header id="inicio">
+    <h1>Clínica Veterinaria Huellas</h1>
+    <nav>
+      <ul>
+        <li><a href="#inicio">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#pedir-cita">Pedir cita</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <section id="servicios">
+      <h2>Servicios</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Servicio</th>
+            <th>Duración</th>
+            <th>Precio</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Consulta general</td>
+            <td>20 min</td>
+            <td>30 €</td>
+          </tr>
+          <tr>
+            <td>Vacunación</td>
+            <td>15 min</td>
+            <td>25 €</td>
+          </tr>
+          <tr>
+            <td>Peluquería</td>
+            <td>60 min</td>
+            <td>35 €</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+    <section id="pedir-cita">
+      <h2>Pedir cita</h2>
+      <form action="cita.php" method="post">
+        <label for="nombre">Nombre del dueño</label>
+        <input type="text" id="nombre" name="nombre">
+
+        <label for="telefono">Teléfono</label>
+        <input type="tel" id="telefono" name="telefono">
+
+        <label for="mascota">Tipo de mascota</label>
+        <select id="mascota" name="mascota">
+          <option value="perro">Perro</option>
+          <option value="gato">Gato</option>
+          <option value="otro">Otro</option>
+        </select>
+
+        <label for="fecha">Fecha</label>
+        <input type="date" id="fecha" name="fecha">
+
+        <button type="submit">Pedir cita</button>
+      </form>
+    </section>
+  </main>
+  <footer>
+    <p>© 2026 Clínica Veterinaria Huellas</p>
+  </footer>
+</body>
+
+</html>
